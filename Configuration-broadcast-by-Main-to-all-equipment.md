@@ -16,7 +16,7 @@ Main responds:		15	16	5	8	19	45	4	31	5	16	0	1	1	84
 `	                16	34	216	1	1	1	187`
 																															
 `Main Response:		15	16	24	31	1	128	0	2	0	1	6	2	12	4	9	11	7	6	8	128	8	132	3	15	5	3	214	128	46	108	2	152	232	220	232	8	38	`
-		`To	Frm	Cmd	Len	`																																	
+		
 																																							
 ##Next Request
 		16	34	216	1	2	1	188																															
@@ -56,15 +56,16 @@ Main responds:		15	16	5	8	19	45	4	31	5	16	0	1	1	84
 		16	34	232	1	0	1	202																															
 		15	16	40	10	0	0	0	254	1	0	0	0	0	0	1	255																						
 	
-##Custom Names 1-10																																						
+##Custom Names 1-10
+These are the custom names that can be configured from the screenlogic interface.  Bits 6+ are the Ascii characters.																																						
 
-		16	34	202	1	0	1	172																															
-Custom Name 1		15	16	10	12	0	87	116	114	70	97	108	108	32	49	0	251	4	236																				
-							W	t	r	F	a	l	l	 	1																																																													
-		16	34	197	1	0	1	167
-		15	16	5	8	19	45	4	31	5	16	0	1	1	84																																																														
-		16	34	202	1	1	1	173
-		15	16	10	12	1	87	116	114	70	97	108	108	32	49	46	53	4	85																				
+`		16	34	202	1	0	1	172																															
+`Custom Name 1	15	16	10	12	0	87	116	114	70	97	108	108	32	49	0	251	4	236																				
+                        					W	t	r	F	a	l	l	 	1																																																										
+`		16	34	197	1	0	1	167
+`		15	16	5	8	19	45	4	31	5	16	0	1	1	84																																																														
+`		16	34	202	1	1	1	173
+`		15	16	10	12	1	87	116	114	70	97	108	108	32	49	46	53	4	85																				
 Custom Name 2				Cmd	Len	Label?	W	t	r	F	a	l	l	 	1	.	5																																					
 		16	34	202	1	2	1	174																															
 Custom Name 3		15	16	10	12	2	87	116	114	70	97	108	108	32	50	0	251	4	239
@@ -91,7 +92,7 @@ Custom Name 9		15	16	10	12	8	85	83	69	82	78	65	77	69	45	48	57	3	226
 Custom Name 10		15	16	10	12	9	85	83	69	82	78	65	77	69	45	49	48	3	219																				
 							U	S	E	R	N	A	M	E	-	1	0
 
-##I think this section is for circuit name/function/section, but not 100% sure																																							
+##I think this section is for circuit name/function/section, but not 100% sure.  I can see the 7th bit in the broadcast changes, and I think this corresponds to the circuit name, but I don't have a list of all the names and their corresponding values (they are displayed alphabetically including the custom names in the remote).																																							
 		16	34	203	1	1	1	174																															
 		15	16	11	5	1	1	72	0	0	1	40																																																																
 		16	34	203	1	2	1	175																															
@@ -141,9 +142,13 @@ Custom Name 10		15	16	10	12	9	85	83	69	82	78	65	77	69	45	49	48	3	219
 		16	34	203	1	20	1	193																															
 		15	16	11	5	20	0	93	0	0	1	79																											
 								Start		End																													
-##SCHEDULES						Sched#	CIRCUIT	HH	MM	HH	MM																												
+##SCHEDULES
+The section starts the schedules.  The time is in HH MM (start) followed by HH MM (end) again in the 7th bit.  If the first HH is 25, then it is not a schedule, but an Egg timer.  6th bit seems to be the schedule #.
+
+						Sched#	CIRCUIT	HH	MM	HH	MM																												
 		16	34	209	1	1	1	180																															
-POOL SCHEDULE	9:29->15:55	15	16	17	7	1	6	9	29	15	55	255	2	88			Where is heat command?																						
+POOL SCHEDULE	9:29->15:55	
+                15	16	17	7	1	6	9	29	15	55	255	2	88			Where is heat command?																						
 		16	34	209	1	2	1	181				EVERY DAY																											
 CLEANER SCHEDULE	14:00-15:30	15	16	17	7	2	4	14	0	15	30	181	1	220																									
 		16	34	209	1	3	1	182				TU, TH, FR, SU																											
