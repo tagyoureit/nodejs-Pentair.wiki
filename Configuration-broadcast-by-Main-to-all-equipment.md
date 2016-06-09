@@ -143,40 +143,73 @@ Custom Name 10		15	16	10	12	9	85	83	69	82	78	65	77	69	45	49	48	3	219
 		15	16	11	5	20	0	93	0	0	1	79																											
 								Start		End																													
 ##SCHEDULES
-The section starts the schedules.  The time is in HH MM (start) followed by HH MM (end) again in the 7th bit.  If the first HH is 25, then it is not a schedule, but an Egg timer.  6th bit seems to be the schedule #.
+The section starts the schedules.  6th bit seems to be the schedule #. The time is in HH MM (start) followed by HH MM (end) again in the 7th bit (through 10th bit).  If the first HH is 25, then it is not a schedule, but an Egg timer.  The 11th bit determines the days of the week, I just haven't had time to decode it yet.
 
-						Sched#	CIRCUIT	HH	MM	HH	MM																												
-		16	34	209	1	1	1	180																															
-POOL SCHEDULE	9:29->15:55	
-                15	16	17	7	1	6	9	29	15	55	255	2	88			Where is heat command?																						
-		16	34	209	1	2	1	181				EVERY DAY																											
-CLEANER SCHEDULE	14:00-15:30	15	16	17	7	2	4	14	0	15	30	181	1	220																									
-		16	34	209	1	3	1	182				TU, TH, FR, SU																											
-SPA EGG TIME		15	16	17	7	3	1	25	0	4	0	0	1	7			25 must mean egg timer…																						
-		16	34	209	1	4	1	183																															
-Pool Egg Timer		15	16	17	7	4	6	25	0	6	30	0	1	45																									
-		16	34	209	1	5	1	184																															
-CLEANER EGG TIMER		15	16	17	7	5	4	25	0	4	0	0	1	12																									
-		16	34	209	1	6	1	185																															
-POOL LOW SCHED	21:10->23:55	15	16	17	7	6	15	21	10	23	55	255	2	103																									
-126		16	34	209	1	7	1	186				EVERY DAY																											
-POOL LOW SCHED		15	16	17	7	7	15	1	1	9	20	255	2	26																									
-	1:01->9:20AM	16	34	209	1	8	1	187				EVERY DAY																											
-SPA LIGHT EGG TIMER		15	16	17	7	8	7	25	0	2	0	0	1	16																									
-		16	34	209	1	9	1	188																															
-Empty?		15	16	17	7	9	0	0	0	0	0	0	0	239																									
-		16	34	209	1	10	1	189																															
-Path Lights Egg Timer		15	16	17	7	10	9	25	0	4	15	0	1	37																									
-		16	34	209	1	11	1	190																															
-SPILLWAY SCHEDULE		15	16	17	7	11	11	13	0	13	10	255	2	31																									
-		16	34	209	1	12	1	191				EVERY DAY!?																											
-Spa??  But why circuit 5?		15	16	17	7	12	5	13	30	13	40	145	1	232																									
-SCHEDULE	13:30->13:40	16	34	200	1	0	1	170				TH, SU																											
-Schedule?		15	16	8	13	86	86	84	86	100	7	0	0	87	0	0	0	0	2	251																			
-					Len	Last Pool Temp	Set Point	??	Last Spa Temp	Spa Set Pt	Heater Mode??			degrees??																									
+
+`
+
+   Sched#   CIRCUIT   HH   MM   HH   MM     Days   
+Request Sched?
+      16   34   209   1   1   1   180   
+
+POOL SCHEDULE   9:29->15:55   Every Day
+      15   16   17   7   1   6   9   29   15   55   255   2   88   
+      16   34   209   1   2   1   181   
+
+CLEANER SCHEDULE   14:00-15:30     TU, TH, FR, SU  
+      15   16   17   7   2   4   14   0   15   30   181   1   220      
+
+      16   34   209   1   3   1   182   
+
+SPA EGG TIME      
+      15   16   17   7   3   1   25   0   4   0   0   1   7   
+
+      16   34   209   1   4   1   183   
+Pool Egg Timer      
+      15   16   17   7   4   6   25   0   6   30   0   1   45   
+
+      16   34   209   1   5   1   184   
+CLEANER EGG TIMER      
+      15   16   17   7   5   4   25   0   4   0   0   1   12   
+
+      16   34   209   1   6   1   185   
+POOL LOW SCHED   21:10->23:55   
+      15   16   17   7   6   15   21   10   23   55   255   2   103  126
+
+      16   34   209   1   7   1   186   
+POOL LOW SCHED      1:01->9:20AM     
+      15   16   17   7   7   15   1   1   9   20   255   2   26   
+   
+      16   34   209   1   8   1   187   
+SPA LIGHT EGG TIMER      15   16   17   7   8   7   25   0   2   0   0   1   16   
+
+      16   34   209   1   9   1   188   
+Empty?      
+      15   16   17   7   9   0   0   0   0   0   0   0   239   
+
+      16   34   209   1   10   1   189   
+Path Lights Egg Timer      
+      15   16   17   7   10   9   25   0   4   15   0   1   37   
+
+      16   34   209   1   11   1   190   
+
+SPILLWAY SCHEDULE      
+      15   16   17   7   11   11   13   0   13   10   255   2   31   
+      16   34   209   1   12   1   191   EVERY DAY!?   
+
+
+Spa??  But why circuit 5? 13:30->13:40   
+      15   16   17   7   12   5   13   30   13   40   145   1   232   
+      16   34   200   1   0   1   170   TH, SU   
+
+
+Schedule?      15   16   8   13   86   86   84   86   100   7   0   0   87   0   0   0   0   2   251     
+    Len   Last Pool Temp   Set Point   ??   Last Spa Temp   Spa Set Pt   Heater Mode??     degrees??   
+
+`  
 
 ##Last section of config... Unknown so far
-		16	34	231	1	0	1	201																															
-		15	16	39	32	7	0	0	0	8	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	45
-		15	16	5	8	19	46	4	31	5	16	0	1	1	85																								
+      16   34   231   1   0   1   201   
+      15   16   39   32   7   0   0   0   8   0   0   0   9   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   45
+      15   16   5   8   19   46   4   31   5   16   0   1   1   85     
 `
