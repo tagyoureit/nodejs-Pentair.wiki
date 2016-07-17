@@ -4,9 +4,21 @@ The primary bit to look at when deciding what type of message is being broadcast
 For this, we know:
 
 ```
-2 = Circuit/Equipment status(?)
-5 = Clock/Time
-8 = Temp/Heat(?)
+1 = Ack Message
+2 = Controller Status
+5 = Date/Time
+8 = Heat/Temperature Status
+11 = Circuit Names
+23 = Pump Status
+134 = Set Circuit
+136 = Set Heat/Temperature
+138 = Set Custom Name
+139 = Set Circuit Name
+197: Wireless Hello?
+200: Get Heat/Temperature
+202: Get Custom Name
+203: Get Circuit Name
+215: Get Pump Status
 ```
 
 
