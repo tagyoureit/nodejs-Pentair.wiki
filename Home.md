@@ -4,3 +4,7 @@ Currently looking for help to decode unknown strings.  Please see [Config](Confi
 
 - [Pump](pumps) messages 
 - [Config](Configuration) messages
+- [Broadcast](Broadcast) messages
+   # [Equipment/Status](Broadcast/#equipment-status) 
+   # [Time/Clock](Broadcast/#time-clock-broadcast) 
+   # [Temp/Heat](Broadcast#temperature-heat)
