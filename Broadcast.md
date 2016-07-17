@@ -1,0 +1,103 @@
+# Broadcast messages
+
+Example
+
+Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+Ex|15| 16|  2| 29| 11| 33| 32|  0|  0|  0|  0|  0|  0|  0| 51|  0| 64|  4| 79| 79| 32|  0| 69|102|  0|  0|  7|  0|  0|182|215|  0| 13|  4|186
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | Action | 2 = Circuit/Equipment status(?); 5 = Clock/Time; 8 = Temp/Heat(?)
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Hour | 
+6 | Y | Min |
+7 | Y | Equipment 1-8 | The first 8 physical circuits
+8 | Y | Features 1-8 | Physical circuits 9-16 
+9 | Y | Features 9-16  | Physical circuits 17-23, Aux X (X is available if solar is not used)
+10 | N | ?
+11 | N | ?
+12 | N | ?
+13 | N | ?
+14 | Y | Unit of Measure | 0 = Fahrenheit; 4 = Celsius
+15 | N | ?
+16 | N | ?
+17 | N | ?
+18 | N | ?
+19 | Y | Water Temp
+20 | N | Temperature 2 | ?
+21 | N |
+22 | N |
+23 | Y | Air Temp
+24 | Y | Solar Temp
+25 | N |
+26 | N |
+27 | N |
+28 | N |
+29 | N |
+30 | N |
+31 | N |
+32 | N |
+33 | N |
+34 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+35 | Y | Checksum Low Bit
+
+
+
+2.  Time/Clock Broadcast
+
+Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+Ex|15| 16|  5| 8| 15| 34| 1| 10| 7| 16|  0| 1| 1| 47
+
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | Action/Command | 5 = Time/Clock Broadcast
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Hour | 
+6 | Y | Min |
+7 | Y | Day of week| (Sun=1, Mon=2, Tue=4, Wed=8, Thu=16, Fri=32, Sat=64)
+8 | Y | Day | Day # in month
+9 | Y | Month  | 
+10 | Y | Year | 20xx
+11 | N | Clock Adjust | ?
+12 | Y | DST | (1=Auto, 0=Manual)
+13 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+14 | Y | Checksum Low Bit
+
+3.  Temperature/Heat
+
+Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15|16|17|18|19
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+Ex|15| 16|  8| 13| 85| 85| 73| 87| 95| 3|  0| 0| 104 | 0|0|0|0|2|247
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | Action/Command | 8 = Temperature/Heat Status
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Temp1 | 
+6 | Y | Temp2 |
+7 | Y | Air Temp| 
+8 | Y | Pool Setpoint
+9 | Y | Spa Setpoint  | 
+10 | Y | Spa/Pool Heat Mode | 2 bits for each (0=Off, 1= Heater, 2=Solar Preferred, 3=Solar Only)
+11 | N | 
+12 | N | 
+13 | Y | Solar Temp 
+14 | N | 
+15 | N | 
+16 | N | 
+17 | N | 
+18 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+19 | Y | Checksum Low Bit
+
+
+
+
