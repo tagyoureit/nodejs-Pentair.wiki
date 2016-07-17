@@ -10,8 +10,8 @@ Example  |16| 96| 7| 15| 10| 0| 0| 0| 170| 4| 226| 0 |0 |0| 0| 0| 1| 22| 14| 2| 
 
 Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
-1 | Y | Destination | Destination [Address](../Addresses) of message 
-2 | Y | Source Address | Sender [Addresses](../Addresses) of message
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Addresses](./Addresses) of message
 3 | Y | Action | 1 = Write command to pump; 4 = Pump Control Panel Off; 5 = Set Pump Mode, 6 = Set Run Mode; 7 = Status(?)
 4 | Y | Length | Number of bytes in the message after this byte
 5 | N | Mode/Command | 0 = Set Pump Control Panel On, 1 = Request pump status, 255 = Set Pump Control Panel Off
