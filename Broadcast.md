@@ -5,11 +5,16 @@ For this, we know:
 
 ```
 1 = Ack Message
-2 = Controller Status
+2 = Controller Status 
 5 = Date/Time
 8 = Heat/Temperature Status
 11 = Circuit Names
 23 = Pump Status
+24 = Config?  Possibly is pump #x present?
+29 = (Response to 221)
+30 = (Response to 222)
+32 = (Response to 224 or 2??)
+33 = (Response to 225)
 134 = Set Circuit
 136 = Set Heat/Temperature
 138 = Set Custom Name
@@ -20,14 +25,16 @@ For this, we know:
 203: Get Circuit Name
 209: Get Schedule
 215: Get Pump Status
-216: Config?
+216: Config?  Is pump present?
+221: Config?
 222: Config?
 224: Config?
 225: Config?
 227: Config?
 231: Config?
 232: Config?
-253: Config?
+252: Config?  
+253: Config?  Response to 252.
 ```
 
 
