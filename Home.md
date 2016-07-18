@@ -1,10 +1,21 @@
 Welcome to the nodejs-Pentair wiki!
 
-Currently looking for help to decode unknown strings.  Please see [Config](Configuration) to help me decode the configuration information spit out by Pentair.
+Currently looking for help to decode unknown strings.  
 
-- [Pump](pumps) messages 
+- [Addresses](Addresses) Address number for source/destination of messages
 - [Config](Configuration) messages
+  1.  [Initial Request](Configuration/#initial-request)
+  2.  TBD
+  3.  [Custom Names](Configuration/#custom-names-1-10)
+  4.  [Circuit Names](Configuration/#circuit-names)
+  5.  [Schedules](Configuration/#schedules)
+  6.  [Heat Set Point](Configuration/#heat-set-point)
+  7.  TBD
+  8.  Date/Time (see below)
 - [Broadcast](Broadcast) messages  
   1. [Equipment/Status](Broadcast/#equipment-status) 
   2. [Time/Clock](Broadcast/#time-clock-broadcast) 
   3. [Temp/Heat](Broadcast#temperature-heat)
+- [Pump](pumps) messages 
+  1.  [Pump Status Messages](pumps/#pump-status-message)
+- [Miscellaneous](Misc) information about special (mostly bitmask) packets
