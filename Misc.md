@@ -2,7 +2,7 @@
 
 ### Circuit bitmask
 The Pentair bus sends many packets in bitmask form.  One of these you will find is the [Circuits/Features](Broadcast#equipment-status) bits 7, 8, 9.
-Each binary bit is an on/off signal for a circuit.
+Each binary bit is an on/off signal for a circuit.  
 0x0000001 = 1 = Only 1st circuit is on  
 0x0000010 = 2= Only 2nd circuit is on  
 ...
