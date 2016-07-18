@@ -5,7 +5,7 @@ The Pentair bus sends many packets in bitmask form.  One of these you will find 
 Each binary bit is an on/off signal for a circuit.  
 0x0000001 = 1 = Only 1st circuit is on  
 0x0000010 = 2= Only 2nd circuit is on  
-...
+...  
 0x0010101 = 21 = Circuits 1, 3, and 5 are on  
 
 Bit 7 is for circuits 1-8, Bit 8 is for 9-16 and Bit 9 is for 17-24.
