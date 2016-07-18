@@ -16,5 +16,5 @@ Thursday = 0x0010000
 Friday = 0x0100000  
 Saturday = 0x1000000  
 
-However, this is different in the [Configuration schedules](config/#schedules)
+However, this is different in the [Configuration schedules](Configuration/#schedules)
 Bitmask 0x0000000; 181 = Tu,Th,Fri,Sun; 145 = Thu,Sun; 255 = Every day; Need to do more research but it seems like 0x01 is always active and 128=Sun; 16=Thu... need to just do some testing.
