@@ -4,11 +4,11 @@ It always seemed that there should be a way for the Main controller to tell the 
 
 Here is what I know so far:
 
-## 1. Initial Request
+## 1. Initial Request (Date/Time)
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-Request|16|34|197|1|0|1|167|
+Request [Get Date/Time](Broadcast/#get-requests)|16|34|197|1|0|1|167|
 Response [Date/Time](Broadcast/#time-clock-broadcast)|15|16|5|8|19|45|4|31|5|16|0|1|1|84
 
 
