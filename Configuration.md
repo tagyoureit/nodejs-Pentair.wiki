@@ -195,45 +195,43 @@ Request|16|34|203|1|20|1|193|
 Response|15|16|11|5|20|0|93|0|0|1|79
 
 
-## 5. SCHEDULES
-The section starts the schedules.  6th bit seems to be the schedule #. The time is in HH MM (start) followed by HH MM (end) again in the 7th bit (through 10th bit).  If the first HH is 25, then it is not a schedule, but an Egg timer.  The 11th bit determines the days of the week, I just haven't had time to decode it yet.
+## 5. Schedules
 
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|209|1|1|1|180|
-|
 Response|15|16|17|7|1|6|9|29|15|55|255|2|88|
-||||||Sched#|CIRCUIT|HH|MM|HH|MM|Days|
+
 ||||||||9:29||15:55||Every Day
 Request|16|34|209|1|2|1|181|
 |
 Response|15|16|17|7|2|4|14|0|15|30|181|1|220|
-CLEANER SCHEDULE|||||||14:00||15:30|  TU, TH, FR, SU  
+||||||Cleaner|14:00||15:30||  TU, TH, FR, SU  
 |
 Request|16|34|209|1|3|1|182|
 Response|15|16|17|7|3|1|25|0|4|0|0|1|7|
-SPA EGG TIMER|
+||||||Spa|Egg Timer||4 hours||  TU, TH, FR, SU
 |
 Request|16|34|209|1|4|1|183|
 Response|15|16|17|7|4|6|25|0|6|30|0|1|45|
-Pool Egg Timer|
+||||||Pool|Egg Timer||6 hours, 30 mins|| 
 |
 Request|16|34|209|1|5|1|184|
 Response|15|16|17|7|5|4|25|0|4|0|0|1|12|
-CLEANER EGG TIMER||
+||||||Cleaner|Egg Timer||4 hours||
 |
 Request|16|34|209|1|6|1|185|
 Response|15|16|17|7|6|15|21|10|23|55|255|2|103
-POOL LOW SCHED|||||||21:10||23:55|
+||||||Pool Low|21:10||23:55||All days
 |
 Request|16|34|209|1|7|1|186|
 Response|15|16|17|7|7|15|1|1|9|20|255|2|26|
-POOL LOW SCHED|||||||1:01||9:20AM|  
+||||||Pool Low|1:01||9:20AM||All days  
 |
 Request|16|34|209|1|8|1|187|
 Response|15|16|17|7|8|7|25|0|2|0|0|1|16|
-SPA LIGHT EGG TIMER|
+||||||Pool Light|Egg Timer||2 hours||
 |
 Request|16|34|209|1|9|1|188|
 Response|15|16|17|7|9|0|0|0|0|0|0|0|239|
@@ -241,15 +239,15 @@ Empty?|
 |
 Request|16|34|209|1|10|1|189|
 Respons|15|16|17|7|10|9|25|0|4|15|0|1|37|
-Path Lights Egg Timer||
+||||||Path Lights|Egg Timer||4 hours, 15 mins||
 |
 Request|16|34|209|1|11|1|190|
 Response|15|16|17|7|11|11|13|0|13|10|255|2|31|
-SPILLWAY SCHEDULE|
+||||||Spillway|1:00pm||1:10pm||All days
 |
 Request|16|34|209|1|12|1|191|
 Response|15|16|17|7|12|5|13|30|13|40|145|1|232|
-Spa??  But why circuit 5? 13:30->13:40|
+||||||Spa|1:30pm||1:40pm||Tu, Thu
 
 #### Request
 
