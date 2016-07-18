@@ -44,13 +44,15 @@ For this, we know:
 There appears to be a relationship between the various Status, Get, and Set messages.  It may be that the low order bits designate the type of message and the high order bits control whether or not you are requesting the current status or setting the current values.  For example the Date/Time message is type 5(00000101).  To request the Date/Time you would set the top two bits resulting in a type of 197(11000101).  To set the Date/Time you would set only the topmost bit resulting in a type of 133(10000101).  The same seems to apply to many of the other message types.
 
 ## Get Requests
-All get requests are of the same form.  The action is set as defined above.  The payload is a single 0.
+All get requests are of the same form.  The action is set as defined above.  The payload is a single byte.  For simple requests that byte is 0, when requesting something that has more than one return value that byte is the index.
 
 Byte|1|2|3|4|5|
 ---|---|---|---|---|---|
-||16|32|action|1|0|
+||16|32|action|1|index|
 |Get Date/Time|16|32|197|1|0|
 |Get Pump Status|16|32|215|1|0|
+|Get Circuit 1 Name|16|32|203|1|1|
+|Get Circuit 18 Name|16|32|203|1|18|
 
 ## Examples
 
