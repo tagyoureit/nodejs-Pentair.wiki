@@ -23,6 +23,7 @@ For this, we know:
 136 = Set Heat/Temperature
 138 = Set Custom Name
 139 = Set Circuit Name
+151 = Set Pump ?
 197 = Get Date/Time
 200 = Get Heat/Temperature
 202 = Get Custom Name
@@ -40,6 +41,7 @@ For this, we know:
 252: Config?  
 253: Config?  Response to 252.
 ```
+There appears to be a relationship between the various Status, Get, and Set messages.  It may be that the low order bits designate the type of message and the high order bits control whether or not you are requesting the current status or setting the current values.  For example the Date/Time message is type 5(00000101).  To request the Date/Time you would set the top two bits resulting in a type of 197(11000101).  To set the Date/Time you would set only the topmost bit resulting in a type of 133(10000101).  The same seems to apply to many of the other message types.
 
 ## Examples
 
