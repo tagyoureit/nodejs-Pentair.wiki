@@ -117,6 +117,8 @@ Byte | Known? | Definition | Details
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 7 | Y | Checksum Low Bit
 
+#### Response
+
 Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
@@ -194,6 +196,35 @@ Response|15|16|11|5|19|0|0|0|0|0|241
 Request|16|34|203|1|20|1|193|
 Response|15|16|11|5|20|0|93|0|0|1|79
 
+
+
+#### Request
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | [Action](Broadcast/#actions) | 203 = Request Name
+4 | N | 1 | Constant?
+5 | Y | Number | Index or ID of name (1-20) 
+6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+7 | Y | Checksum Low Bit
+
+#### Response
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | [Action](Broadcast/#actions) | 11 = Send Name
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Number | Index or ID of custom name (1-20) 
+6 | N | Type? | Possibly type of circuit (eg Feature, color wheel, spa, etc)
+7 | Y/N | Name | ID for a list of names (need to get these)
+8 | N | Unknown/future?
+9 | N | Unknown/future?
+10 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+11 | Y | Checksum Low Bit
 
 ## 5. Schedules
 
