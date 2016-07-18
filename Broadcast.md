@@ -43,6 +43,15 @@ For this, we know:
 ```
 There appears to be a relationship between the various Status, Get, and Set messages.  It may be that the low order bits designate the type of message and the high order bits control whether or not you are requesting the current status or setting the current values.  For example the Date/Time message is type 5(00000101).  To request the Date/Time you would set the top two bits resulting in a type of 197(11000101).  To set the Date/Time you would set only the topmost bit resulting in a type of 133(10000101).  The same seems to apply to many of the other message types.
 
+## Get Requests
+All get requests are of the same form.  The type is set as defined above.  The payload is a single 0.
+
+Byte|1|2|3|4|5|
+---|---|---|---|---|---|
+||16|32|type|1|0|
+|Get Date/Time|16|32|197|1|0|
+|Get Pump Status|16|32|215|1|0|
+
 ## Examples
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
