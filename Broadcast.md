@@ -3,12 +3,14 @@
 The primary bit to look at when deciding what type of message is being broadcast is the Action/Command bit.  
 For this, we know:
 
+### Actions
 ```
 1 = Ack Message
 2 = Controller Status 
 5 = Date/Time
 8 = Heat/Temperature Status
 11 = Circuit Names
+17 = Schedule details
 23 = Pump Status
 24 = Config?  Possibly is pump #x present?
 29 = (Response to 221)
@@ -37,8 +39,6 @@ For this, we know:
 253: Config?  Response to 252.
 ```
 
-
-
 ## Examples
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
@@ -58,7 +58,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action | 2 = Circuit/Equipment status(?); 5 = Clock/Time; 8 = Temp/Heat(?)
+3 | Y | [Action](#actions) | 2 = Circuit/Equipment status(?); 5 = Clock/Time; 8 = Temp/Heat(?)
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Hour | 
 6 | Y | Min |
@@ -105,7 +105,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action/Command | 5 = Time/Clock Broadcast
+3 | Y | [Action](#actions) | 5 = Time/Clock Broadcast
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Hour | 
 6 | Y | Min |
@@ -129,7 +129,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action/Command | 8 = Temperature/Heat Status
+3 | Y | [Action](#actions) | 8 = Temperature/Heat Status
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Temp1 | 
 6 | Y | Temp2 |
