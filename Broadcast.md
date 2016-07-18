@@ -8,6 +8,7 @@ For this, we know:
 1 = Ack Message
 2 = Controller Status 
 5 = Date/Time
+7 = Pump Status
 8 = Heat/Temperature Status
 11 = Circuit Names
 17 = Schedule details
@@ -17,16 +18,17 @@ For this, we know:
 30 = (Response to 222)
 32 = (Response to 224 or 2??)
 33 = (Response to 225)
+133 = Set Date/Time
 134 = Set Circuit
 136 = Set Heat/Temperature
 138 = Set Custom Name
 139 = Set Circuit Name
-197: Wireless Hello?  Request Status.
-200: Get Heat/Temperature
-202: Get Custom Name
-203: Get Circuit Name
-209: Get Schedule
-215: Get Pump Status
+197 = Get Date/Time
+200 = Get Heat/Temperature
+202 = Get Custom Name
+203 = Get Circuit Name
+209 = Get Schedule
+215 = Get Pump Status
 216: Config?  Is pump present?
 221: Config?
 222: Config?
