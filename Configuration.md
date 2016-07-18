@@ -4,7 +4,7 @@ It always seemed that there should be a way for the Main controller to tell the 
 
 Here is what I know so far:
 
-## 1. Initial Request  - Request Status(?)
+## 1. Initial Request
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -15,7 +15,7 @@ Response [Date/Time](Broadcast/#time-clock-broadcast)|15|16|5|8|19|45|4|31|5|16|
 
 ## 2. Next Request(s) - Some configuration information TBD
 
-### 2.1 Request for Pump information??
+### 2.1 Request for Pump (or valve) information??
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|216|1|1|1|187
@@ -39,6 +39,7 @@ Response|15|16|29|24|2|0|0|0|128|1|255|255|255|0|7|2|1|8|5|6|7|8|9|10|1|2|3|4|4|
 |
 Request|16|34|224|1|0|1|194|
 Response|15|16|32|11|0|7|2|1|8|5|6|7|8|9|10|1|56|
+Pump or valves??
 |
 Request|16|34|224|1|1|1|195|
 Response|15|16|32|11|1|1|2|3|4|5|6|7|8|9|10|1|49
