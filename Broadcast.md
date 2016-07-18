@@ -76,7 +76,7 @@ Byte | Known? | Definition | Details
 18 | N | ?
 19 | Y | Water Temp
 20 | N | Temperature 2 | ?
-21 | N |
+21 | Y | [Pool/Spa Heat Mode](Misc/#spa-pool-heat-mode)
 22 | N |
 23 | Y | Air Temp
 24 | Y | Solar Temp
@@ -136,7 +136,7 @@ Byte | Known? | Definition | Details
 7 | Y | Air Temp| 
 8 | Y | Pool Setpoint
 9 | Y | Spa Setpoint  | 
-10 | Y | Spa/Pool Heat Mode | 2 bits for each (0=Off, 1= Heater, 2=Solar Preferred, 3=Solar Only)
+10 | Y | [Pool/Spa Heat Mode](Misc/#spa-pool-heat-mode) | 2 bits for each (0=Off, 1= Heater, 2=Solar Preferred, 3=Solar Only)
 11 | N | 
 12 | N | 
 13 | Y | Solar Temp 
