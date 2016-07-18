@@ -14,11 +14,20 @@ For this, we know:
 136 = Set Heat/Temperature
 138 = Set Custom Name
 139 = Set Circuit Name
-197: Wireless Hello?
+197: Wireless Hello?  Request Status.
 200: Get Heat/Temperature
 202: Get Custom Name
 203: Get Circuit Name
+209: Get Schedule
 215: Get Pump Status
+216: Config?
+222: Config?
+224: Config?
+225: Config?
+227: Config?
+231: Config?
+232: Config?
+253: Config?
 ```
 
 
