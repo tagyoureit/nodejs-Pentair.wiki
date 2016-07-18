@@ -8,13 +8,13 @@ Pentair controller sends the pool and spa heat status as a 4 digit binary byte f
 ### Day of week
 In the [Time Clock Broadcast](Broadcast/#time-clock-broadcast) this is 
 (Sun=1, Mon=2, Tue=4, Wed=8, Thu=16, Fri=32, Sat=64)
-Sunday = 0x0000001
-Monday = 0x0000010
-Tuesday = 0x0000100
-Wednesday = 0x0001000
-Thursday = 0x0010000
-Friday = 0x0100000
-Saturday = 0x1000000
+Sunday = 0x0000001  
+Monday = 0x0000010  
+Tuesday = 0x0000100  
+Wednesday = 0x0001000  
+Thursday = 0x0010000  
+Friday = 0x0100000  
+Saturday = 0x1000000  
 
 However, this is different in the [Configuration schedules](config/#schedules)
 Bitmask 0x0000000; 181 = Tu,Th,Fri,Sun; 145 = Thu,Sun; 255 = Every day; Need to do more research but it seems like 0x01 is always active and 128=Sun; 16=Thu... need to just do some testing.
