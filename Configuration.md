@@ -110,7 +110,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action | 202 = Request Custom Name
+3 | Y | [Action](Broadcast/#actions) | 202 = Request Custom Name
 4 | N | 1 | Constant?
 5 | Y | Number | Index or ID of custom name (0-9) 
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
@@ -120,7 +120,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action | 10 = Send Custom Name
+3 | Y | [Action](Broadcast/#actions) | 10 = Send Custom Name
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Number | Index or ID of custom name (0-9) 
 6 | Y | Char1 | Ascii value of custom name digit 1
@@ -256,7 +256,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action | 209 = Get Schedule
+3 | Y | [Action](Broadcast/#actions) | 209 = Get Schedule
 4 | Y | 1 | Constant; possibly pool address?
 5 | Y | Schedule # | Schedule 1-12 
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
@@ -268,7 +268,7 @@ Byte | Known? | Definition | Details
 ---: | ------ | ------------- | -------------
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
-3 | Y | Action | 17 = Schedule (as previously saved)
+3 | Y | [Action](Broadcast/#actions) | 17 = Schedule (as previously saved)
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | ID | Schedule ID/# (1-12) 
 6 | N | Circuit | Which circuit is the schedule on?
