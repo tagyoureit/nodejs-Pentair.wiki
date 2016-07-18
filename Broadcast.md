@@ -62,9 +62,9 @@ Byte | Known? | Definition | Details
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Hour | 
 6 | Y | Min |
-7 | Y | Equipment 1-8 | The first 8 physical circuits
-8 | Y | Features 1-8 | Physical circuits 9-16 
-9 | Y | Features 9-16  | Physical circuits 17-23, Aux X (X is available if solar is not used)
+7 | Y | Equipment 1-8 | The first 8 physical circuits [See circuit bitmask](misc/#circuit-bitmask)
+8 | Y | Features 1-8 | Physical circuits 9-16 [See circuit bitmask](misc/#circuit-bitmask)
+9 | Y | Features 9-16  | Physical circuits 17-23, Aux X (X is available if solar is not used) [See circuit bitmask](misc/#circuit-bitmask)
 10 | N | ?
 11 | N | ?
 12 | N | ?
