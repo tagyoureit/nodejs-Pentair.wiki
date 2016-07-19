@@ -11,14 +11,14 @@ For this, we know:
 7 = Pump Status
 8 = Heat/Temperature Status
 11 = Circuit Names/Function
+16 = Heat Pump Status?
 17 = Schedule details
+19 = IntelliChem pH
 23 = Pump Status
-24 = Config?  Possibly is pump #x present?
+24 = Pump Config
+25 = IntelliChlor Status
 29 = Valve Status
-30 = (Response to 222)
-32 = (Response to 224)
-33 = (Response to 225)
-34 = Solar Status
+34 = Solar/Heat Pump Status
 35 = Delay Status
 40 = Settings?
 
@@ -27,29 +27,31 @@ For this, we know:
 136 = Set Heat/Temperature
 138 = Set Custom Name
 139 = Set Circuit Name/Function
-151 = Set Pump ?
+144 = Set Heat Pump
+147 = Set IntelliChem
+152 = Set Pump Config
+153 = Set IntelliChlor
 157 = Set Valves
-162 = Set Solar
+162 = Set Solar/Heat Pump
 163 = Set Delay
 
 197 = Get Date/Time
 200 = Get Heat/Temperature
 202 = Get Custom Name
 203 = Get Circuit Name/Function
+208 = Get Heat Pump
 209 = Get Schedule
+211 = Get IntelliChem
 215 = Get Pump Status
-216: Config?  Is pump present?
+216 = Get Pump Config
+217 = Get IntelliChlor
 221 = Get Valves
-222: Config?
-224: Config?
-225: Config?
-226 = Get Solar
+226 = Get Solar/Heat Pump
 227 = Get Delays
-231: Config?
 232 = Get Settings?
 
-252 = Version Status
-253 = Get Versions
+252 = SW Version Info
+253 = Get SW Version
 ```
 There appears to be a relationship between the various Status, Get, and Set messages.  It may be that the low order bits designate the type of message and the high order bits control whether or not you are requesting the current status or setting the current values.  For example the Date/Time message is type 5(00000101).  To request the Date/Time you would set the top two bits resulting in a type of 197(11000101).  To set the Date/Time you would set only the topmost bit resulting in a type of 133(10000101).  The same seems to apply to many of the other message types.
 
