@@ -16,7 +16,7 @@ For this, we know:
 24 = Config?  Possibly is pump #x present?
 29 = Valve Status
 30 = (Response to 222)
-32 = (Response to 224 or 2??)
+32 = (Response to 224)
 33 = (Response to 225)
 34 = Solar Status
 35 = Delay Status
@@ -39,17 +39,17 @@ For this, we know:
 209 = Get Schedule
 215 = Get Pump Status
 216: Config?  Is pump present?
-221: Get Valves
+221 = Get Valves
 222: Config?
 224: Config?
 225: Config?
-226: Get Solar
-227: Get Delays
+226 = Get Solar
+227 = Get Delays
 231: Config?
-232: Get Settings?
+232 = Get Settings?
 
-252: Version Status
-253: Get Versions
+252 = Version Status
+253 = Get Versions
 ```
 There appears to be a relationship between the various Status, Get, and Set messages.  It may be that the low order bits designate the type of message and the high order bits control whether or not you are requesting the current status or setting the current values.  For example the Date/Time message is type 5(00000101).  To request the Date/Time you would set the top two bits resulting in a type of 197(11000101).  To set the Date/Time you would set only the topmost bit resulting in a type of 133(10000101).  The same seems to apply to many of the other message types.
 
