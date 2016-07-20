@@ -174,6 +174,33 @@ Byte | Known? | Definition | Details
 18 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 19 | Y | Checksum Low Bit
 
+## Software Version
+Byte|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+Ex|15|16|252|17|0|2|100|0|0|1|10|0|0|0|0|0|0|0|0|0|0|2|76|
 
-
-
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | [Action](#actions) | 252 = SW Version
+4 | Y | Length | Number of bytes in the message after this byte
+5 | N |
+6 | Y | SW Major Version
+7 | Y | SW Minor Version (%03d)
+8 | N |
+9 | N | 
+10 | Y | Bootloader Major Version
+11 | Y | Bootloader Minor Version (%03d)
+12 | N | 
+13 | N | 
+14 | N | 
+15 | N | 
+16 | N |
+17 | N |
+18 | N |
+19 | N |
+20 | N |
+21 | N |
+22 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+23 | Y | Checksum Low Bit
