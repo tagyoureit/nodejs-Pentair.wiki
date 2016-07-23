@@ -1,6 +1,6 @@
-Welcome to the nodejs-Pentair wiki!
+# Welcome to the nodejs-Pentair wiki!
 
-Currently looking for help to decode the following unknown strings.  
+###Currently looking for help to decode the following unknown strings.  
 * Anything unknown in the broadcast or configuration sections
 * Pump configuration
 * Any custom lighting/color (I don't have these in my system)
@@ -8,6 +8,7 @@ Currently looking for help to decode the following unknown strings.
 * Valve configuration
 * Anything else still yet unknown (there's quite a bit left!)
 
+### What is documented so far
 - [Addresses](Addresses) Address number for source/destination of messages
 - [Config](Configuration) messages
   1.  [Initial Request](Configuration/#initial-request)
