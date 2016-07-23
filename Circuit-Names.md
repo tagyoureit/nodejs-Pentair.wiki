@@ -115,3 +115,25 @@ USERNAME-07|206
 USERNAME-08|207
 USERNAME-09|208
 USERNAME-10|209
+
+# Functions
+
+Circuit Functions and Freeze Protection
+
+Function| ID
+---|---:
+0 | Generic
+1|Spa
+2|Pool
+5 | Master Cleaner
+7 | Light
+9 | SAM Light
+10 | SAL Light
+11 | Photon Gen
+12 | color wheel
+14 | Spillway
+15 | Floor Cleaner
+16 | Intellibrite
+17 | MagicStream
+19 | Not Used
+64 | Freeze protection on
