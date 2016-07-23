@@ -146,52 +146,15 @@ Byte | Known? | Definition | Details
 
 ## 5. Schedules
 
+Still need to figure out the 6th byte on the response packet and how it relates to the circuits.
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|209|1|1|1|180|
 Response|15|16|17|7|1|6|9|29|15|55|255|2|88|
 ||||||||9:29||15:55||Every Day
-Request|16|34|209|1|2|1|181|
 |
-Response|15|16|17|7|2|4|14|0|15|30|181|1|220|
-|||||||Cleaner|14:00||15:30||  TU, TH, FR, SU  
-|
-Request|16|34|209|1|3|1|182|
-Response|15|16|17|7|3|1|25|0|4|0|0|1|7|
-|||||||Spa|Egg Timer||4 hours||  
-|
-Request|16|34|209|1|4|1|183|
-Response|15|16|17|7|4|6|25|0|6|30|0|1|45|
-|||||||Pool|Egg Timer||6 hours, 30 mins|| 
-|
-Request|16|34|209|1|5|1|184|
-Response|15|16|17|7|5|4|25|0|4|0|0|1|12|
-|||||||Cleaner|Egg Timer||4 hours||
-|
-Request|16|34|209|1|6|1|185|
-Response|15|16|17|7|6|15|21|10|23|55|255|2|103
-|||||||Pool Low|21:10||23:55||All days
-|
-Request|16|34|209|1|7|1|186|
-Response|15|16|17|7|7|15|1|1|9|20|255|2|26|
-|||||||Pool Low|1:01||9:20AM||All days  
-|
-Request|16|34|209|1|8|1|187|
-Response|15|16|17|7|8|7|25|0|2|0|0|1|16|
-|||||||Pool Light|Egg Timer||2 hours||
-|
-Request|16|34|209|1|9|1|188|
-Response|15|16|17|7|9|0|0|0|0|0|0|0|239|
-Empty?|
-|
-Request|16|34|209|1|10|1|189|
-Respons|15|16|17|7|10|9|25|0|4|15|0|1|37|
-|||||||Path Lights|Egg Timer||4 hours, 15 mins||
-|
-Request|16|34|209|1|11|1|190|
-Response|15|16|17|7|11|11|13|0|13|10|255|2|31|
-|||||||Spillway|1:00pm||1:10pm||All days
+|||||1..12
 |
 Request|16|34|209|1|12|1|191|
 Response|15|16|17|7|12|5|13|30|13|40|145|1|232|
