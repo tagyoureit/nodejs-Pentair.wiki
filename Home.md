@@ -12,6 +12,7 @@ Currently looking for help to decode unknown strings.
   6.  [Heat Set Point](Configuration/#heat-set-point)
   7.  TBD
   8.  Date/Time (see below)
+- [Circuit Names](Circuit-Names)
 - [Broadcast](Broadcast) messages  
   1. [Equipment/Status](Broadcast/#equipment-status) 
   2. [Time/Clock](Broadcast/#time-clock-broadcast) 
