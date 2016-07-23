@@ -1,6 +1,12 @@
 Welcome to the nodejs-Pentair wiki!
 
-Currently looking for help to decode unknown strings.  
+Currently looking for help to decode the following unknown strings.  
+[ ] Anything unknown in the broadcast or configuration sections
+[ ] Pump configuration
+[ ] Any custom lighting/color (I don't have these in my system)
+[ ] Intellichlor
+[ ] Valve configuration
+
 
 - [Addresses](Addresses) Address number for source/destination of messages
 - [Config](Configuration) messages
