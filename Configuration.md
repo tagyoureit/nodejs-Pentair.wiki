@@ -137,8 +137,8 @@ Byte | Known? | Definition | Details
 3 | Y | [Action](Broadcast/#actions) | 11 = Send Name
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Number | Index or ID of custom name (1-20) 
-6 | N | Type? | Possibly type of circuit (eg Feature, color wheel, spa, etc)
-7 | Y/N | Name | ID for a list of names (need to get these)
+6 | Y | Function | [Circuit Function](Circuit-Names#Functions) (eg Feature, color wheel, spa, etc)
+7 | Y | Name | ID for a [list of names](Circuit-Names)
 8 | N | Unknown/future?
 9 | N | Unknown/future?
 10 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
