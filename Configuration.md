@@ -132,7 +132,7 @@ Byte | Known? | Definition | Details
 18 | Y | Checksum Low Bit
 
 ## 4. Circuit Names
-I can see the 7th bit in the broadcast changes, and I think this corresponds to the circuit name, but I don't have a list of all the names and their corresponding values (they are displayed alphabetically including the custom names in the remote).
+The 7th bit refers to the list of [circuit names](Circuit-Names).  The ID #'s 200-209 refer to the [custom names](#3.-Custom-Names-1-10).
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
