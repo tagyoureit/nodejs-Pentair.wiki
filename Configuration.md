@@ -82,7 +82,7 @@ Byte | Known? | Definition | Details
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
 3 | Y | [Action](Broadcast/#actions) | 202 = Request Custom Name
-4 | N | 1 | Constant?
+4 | Y | 1 | Length of message
 5 | Y | Number | Index or ID of custom name (0-9) 
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 7 | Y | Checksum Low Bit
