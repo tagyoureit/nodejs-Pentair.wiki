@@ -10,6 +10,7 @@ For this, we know:
 5 = Date/Time
 7 = Pump Status
 8 = Heat/Temperature Status
+10 = Custom Names
 11 = Circuit Names/Function
 16 = Heat Pump Status?
 17 = Schedule details
