@@ -21,6 +21,7 @@ For this, we know:
 29 = Valve Status
 34 = Solar/Heat Pump Status
 35 = Delay Status
+39 = ?
 40 = Settings?
 
 133 = Set Date/Time
@@ -49,6 +50,7 @@ For this, we know:
 221 = Get Valves
 226 = Get Solar/Heat Pump
 227 = Get Delays
+231 = ?
 232 = Get Settings?
 
 252 = SW Version Info
