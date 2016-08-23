@@ -146,8 +146,6 @@ Byte | Known? | Definition | Details
 
 ## 5. Schedules
 
-Still need to figure out the 6th byte on the response packet and how it relates to the circuits.
-
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|209|1|1|1|180|
@@ -167,7 +165,7 @@ Byte | Known? | Definition | Details
 1 | Y | Destination | Destination [Address](./Addresses) of message 
 2 | Y | Source Address | Sender [Address](./Addresses) of message
 3 | Y | [Action](Broadcast/#actions) | 209 = Get Schedule
-4 | Y | 1 | Constant; possibly pool address?
+4 | Y | 1 | Length
 5 | Y | Schedule # | Schedule 1-12 
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 7 | Y | Checksum Low Bit
