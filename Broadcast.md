@@ -163,7 +163,7 @@ Byte | Known? | Definition | Details
 3 | Y | [Action](#actions) | 5 = Time/Clock Broadcast
 4 | Y | Length | Number of bytes in the message after this byte
 5 | Y | Pool Heat Set point | 
-6 | Y | Spa Heat Set point |
+6 | Y | Spa Heat Set point | See [Miscellaneous](./Misc)
 7 | Y | Pool/Spa Heat Mode
 8 | N | 0 | Is this always 0?
 9 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
