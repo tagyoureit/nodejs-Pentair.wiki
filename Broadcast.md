@@ -149,6 +149,27 @@ Byte | Known? | Definition | Details
 14 | Y | Checksum Low Bit
 
 
+##  Set Pool/Spa Heat
+
+Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 
+---|---|---|---|---|---|---|---|---|---|---|
+Ex|116| 34|  136| 4| 87| 100| 15| 0| 2| 55|
+
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Address](./Addresses) of message
+3 | Y | [Action](#actions) | 5 = Time/Clock Broadcast
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Pool Heat Set point | 
+6 | Y | Spa Heat Set point |
+7 | Y | Pool/Spa Heat Mode
+8 | N | 0 | Is this always 0?
+9 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+10 | Y | Checksum Low Bit
+
+
 ##  Temperature Heat
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15|16|17|18|19
