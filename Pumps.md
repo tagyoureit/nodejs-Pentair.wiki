@@ -41,3 +41,29 @@ Action | Mode\Command | Description
 4|255|Turn off the pump's control panel (system controller is controlling the pump)
 5|?|Set Pump Mode
 7|1|Request Pump Status
+
+
+<Need to work on this formatting...>
+The <01> and <04> seem to be for for the IntelliComII.  
+<05> works with my IntelliTouch and VS Pump.  
+
+cmd      data               data explanation
+====  ========   ====================================================================
+<01>  <03><33> = Run the following Speed Program <00><00>=Off, <00><08>=1, <00><10>=2, <00><18>=3, <00><20>=4
+<01>  <03><39> = Set Speed Setting Program 1 to speed <xx><xx> in rpm
+<01>  <03><40> = Set Speed Setting Program 2 to speed <xx><xx> in rpm
+<01>  <03><41> = Set Speed Setting Program 3 to speed <xx><xx> in rpm
+<01>  <03><42> = Set Speed Setting Program 4 to speed <xx><xx> in rpm
+<01>  <03><43> = set pump timer to <xx><xx> minutes (or might be <hr><mn>??)
+<04>  <00>         = set pump control panel to local (local panel on)
+<04>  <255>        = set pump to remote control (local panel off)
+<05>  <00>         = set pump to filter
+<05>  <01>         = set pump to manual
+<05>  <02>         = set pump to speed 1
+<05>  <03>         = set pump to speed 2
+<05>  <04>         = set pump to speed 3
+<05>  <05>         = set pump to speed 4
+<05>  <06>         = set pump to feature 1
+<06>  <04>         = Turn pump off
+<06>  <10>         = Turn pump on
+<07>               = Request/Return Status (see above)
