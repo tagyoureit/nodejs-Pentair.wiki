@@ -27,3 +27,4 @@
 - [Pump](pumps) messages 
   1.  [Pump Status Messages](pumps/#pump-status-message)
 - [Miscellaneous](Misc) information about special (mostly bitmask) packets
+- [Chlorinator](Chlorinator)
