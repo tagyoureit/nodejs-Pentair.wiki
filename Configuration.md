@@ -1,8 +1,8 @@
 # Configuration
 
-It always seemed that there should be a way for the Main controller to tell the remote controls/wireless/etc what the pool configuration is.  Sure enough, if any material changes (change temperature, circuit names, circuit configuration, schedules, egg timers, etc the controller will re-broadcast the setup to all devices.  The setup seems rather confusing, but with some collaboration (and testing), we should be able to decode it.
+It always seemed that there should be a way for the Main controller to tell the remote controls/wireless/etc what the pool configuration is.  Sure enough, if any material changes (change temperature, circuit names, circuit configuration, schedules, egg timers, etc the Screenlogic Wireless unit will re-request all the status (aka it will be rebroadcast to every device).  
 
-## 1. Initial Request (Date/Time)
+### 1. Initial Request (Date/Time)
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -11,9 +11,8 @@ Response [Date/Time](Broadcast/#time-clock-broadcast)|15|16|5|8|19|45|4|31|5|16|
 
 
 
-## 2. Next Request(s) - Some configuration information TBD
+### 2. Get Pump Configuration
 
-### 2.1 Request for Pump (or valve) information??
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|216|1|1|1|187
@@ -23,42 +22,54 @@ Request|16|34|216|1|2|1|188|
 Response|15|16|24|31|2|128|3|2|0|12|3|5|5|13|7|14|11|0|3|0|3|0|3|0|3|12|232|220|208|184|232|232|232|232|28|8|242|
 
 
-### 2.2 Request for ___?
+### 3 Request for Software Version
+
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|253|1|0|1|223|
 Response|15|16|252|17|0|2|90|0|0|1|10|0|0|0|0|0|0|0|0|0|0|2|66
-|
+
+### 4 Request for ___??
+
 Request|16|34|222|1|0|1|192|
 Response|15|16|30|16|0|0|0|0|1|72|0|0|0|46|0|0|0|2|0|0|1|117|
-|
+
+### 5 Request for Valve Status
+
 Request|16|34|221|1|0|1|191|
 Response|15|16|29|24|2|0|0|0|128|1|255|255|255|0|7|2|1|8|5|6|7|8|9|10|1|2|3|4|4|204
-|
+
+### 6 Request for ___??
+
 Request|16|34|224|1|0|1|194|
 Response|15|16|32|11|0|7|2|1|8|5|6|7|8|9|10|1|56|
 Pump or valves??|
 |
 Request|16|34|224|1|1|1|195|
 Response|15|16|32|11|1|1|2|3|4|5|6|7|8|9|10|1|49
-|
+
+### 7 Request for ___??
 Request|16|34|214|1|0|1|184|
 Reponse|15|16|22|16|0|2|0|0|0|1|50|10|1|144|13|122|15|130|0|0|2|220|
-|
+
+### 8 Request for Solar/Heat Pump Status
 Request|16|34|226|1|0|1|196|
 Response|15|16|34|3|7|128|0|1|122
-|
+
+### 9 Request for ___??
 Request|16|34|225|1|0|1|195|
 Response|15|16|33|4|1|2|3|4|0|253|
-|
+
+### 10 Request for Delay Status
 Request|16|34|227|1|0|1|197|
 Response|15|16|35|2|16|0|1|3
-|
+
+### 11 Request for Settings(?)
 Request|16|34|232|1|0|1|202|
 Response|15|16|40|10|0|0|0|254|1|0|0|0|0|0|1|255
 |
 
-## 3. Custom Names 1-10
+### 12 Custom Names 1-10
 These are the custom names that can be configured from the screenlogic interface.  Bits 6+ are the Ascii characters.
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20|
@@ -99,7 +110,7 @@ Byte | Known? | Definition | Details
 17 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 18 | Y | Checksum Low Bit
 
-## 4. Circuit Names
+### 13 Circuit Names
 The 7th bit refers to the list of [circuit names](Circuit-Names).  The ID #'s 200-209 refer to the [custom names](#3.-Custom-Names-1-10).
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11|
@@ -142,7 +153,7 @@ Byte | Known? | Definition | Details
 10 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 11 | Y | Checksum Low Bit
 
-## 5. Schedules
+### 14 Schedules
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -188,7 +199,7 @@ Byte | Known? | Definition | Details
 
 
 
-## 6.  Heat Set Points
+### 15  Get Heat Set Points
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 16| 17|18 | 19| 20| 21| 22| 23| 24| 25| 26| 27| 28| 29| 30| 31| 32|33|34|35|
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 Request|16|34|200|1|0|1|170|
