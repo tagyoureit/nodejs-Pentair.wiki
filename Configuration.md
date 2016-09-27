@@ -2,8 +2,6 @@
 
 It always seemed that there should be a way for the Main controller to tell the remote controls/wireless/etc what the pool configuration is.  Sure enough, if any material changes (change temperature, circuit names, circuit configuration, schedules, egg timers, etc the controller will re-broadcast the setup to all devices.  The setup seems rather confusing, but with some collaboration (and testing), we should be able to decode it.
 
-Here is what I know so far:
-
 ## 1. Initial Request (Date/Time)
 
 Byte|1|2|3|4| 5| 6 | 7 | 8| 9| 10| 11| 12| 13| 14| 15| 
