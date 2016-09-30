@@ -30,6 +30,7 @@ For this, we know:
 138 = Set Custom Name
 139 = Set Circuit Name/Function
 144 = Set Heat Pump
+145 = Set Schedule
 147 = Set IntelliChem
 152 = Set Pump Config
 153 = Set IntelliChlor
