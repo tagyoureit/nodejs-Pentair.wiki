@@ -112,3 +112,13 @@ Byte | Known? | Definition | Details
 5 | Y | Mode/Command | 0=Set pump control panel (local) on; 255=Set pump control panel (local) off 
 6 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 7 | Y | Checksum Low Bit
+
+
+
+## Run Program X has a different type of response
+
+16:55:52.137 VERBOSE Sent Packet 255,0,255,165,0,96,34,1,4,3,33,0,8,1,88 Try: 1
+16:55:52.150 DEBUG Msg# 7  Msg received: 34,96,1,2,0,8,1,50
+                           Msg written: 255,0,255,165,0,96,34,1,4,3,33,0,8,1,88
+                           Match?: true
+16:55:52.164 VERBOSE Msg# 7   Pump1: Speed Set to 8 rpm: [34,96,1,2,0,8,1,50]
