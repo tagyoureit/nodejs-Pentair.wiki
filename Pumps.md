@@ -9,6 +9,7 @@ The <01> and <04> seem to be for for the IntelliComII.
 
 Action | Mode\Command | Description
 ---|---|---
+<01>|  <02>     | Speed mode set to <xx><xx>
 <01>|  <03><33> | Run the following Speed Program <00><00>=Off, <00><08>=1, <00><10>=2, <00><18>=3, <00><20>=4
 <01>|  <03><39> | Set Speed Setting Program 1 to speed <xx><xx> in rpm
 <01>|  <03><40> | Set Speed Setting Program 2 to speed <xx><xx> in rpm
@@ -71,6 +72,8 @@ Byte | Known? | Definition | Details
 
 ##  Set Speed Mode
 
+Request
+
 Byte|     1 | 2|  3| 4| 5| 6 | 7| 8| 9 | 10 |   
 ---|---|---|---|---|---|---|---|---|---|---|---|  
 Example  |96| 16| 1| 4| 3| 39| 2| 238| 2| 52 |   
@@ -87,6 +90,24 @@ Byte | Known? | Definition | Details
 8 | Y | Low Bit | If Run then 0=off; 8=Prog1; 16=Prog2;24=Prog3;32=Prog4 (Low bit will be 0)
 9 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
 10 | Y | Checksum Low Bit
+
+
+Response
+
+Byte|     1 | 2|  3| 4| 5| 6 | 7| 8|  
+---|---|---|---|---|---|---|---|---|---| 
+Example  |34| 96| 1| 2| 3| 232| 2| 21  
+
+Byte | Known? | Definition | Details
+---: | ------ | ------------- | -------------
+1 | Y | Destination | Destination [Address](./Addresses) of message 
+2 | Y | Source Address | Sender [Addresses](./Addresses) of message
+3 | Y | Action | 1=Speed mode set
+4 | Y | Length | Number of bytes in the message after this byte
+5 | Y | Speed Mode High | (256)*this byte+byte 5
+6 | Y | Speed Mode Low |  
+7 | Y | Checksum High Bit | This bit * 256 + low bit = checksum
+8 | Y | Checksum Low Bit
 
 ##  Remote Control Mode
 
