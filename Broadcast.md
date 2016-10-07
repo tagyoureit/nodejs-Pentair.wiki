@@ -8,6 +8,7 @@ For this, we know:
 1 = Ack Message
 2 = Controller Status 
 5 = Date/Time
+6 = Circuit (?)
 7 = Pump Status
 8 = Heat/Temperature Status
 10 = Custom Names
@@ -32,6 +33,7 @@ For this, we know:
 144 = Set Heat Pump
 145 = Set Schedule
 147 = Set IntelliChem
+151 = Set Pump Status (?)
 152 = Set Pump Config
 153 = Set IntelliChlor
 157 = Set Valves
@@ -39,6 +41,7 @@ For this, we know:
 163 = Set Delay
 
 197 = Get Date/Time
+198 = Get Circuit
 200 = Get Heat/Temperature
 202 = Get Custom Name
 203 = Get Circuit Name/Function
