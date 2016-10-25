@@ -40,6 +40,7 @@ For this, we know:
 162 = Set Solar/Heat Pump
 163 = Set Delay
 
+194 = Get Status
 197 = Get Date/Time
 198 = Get Circuit
 200 = Get Heat/Temperature
