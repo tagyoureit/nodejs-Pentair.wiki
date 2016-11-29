@@ -64,8 +64,6 @@ module.exports = function(container) {
 }
 ```
 
-If you are using HTTP instead of HTTPS, set the io.connect to http and secure: false.
-
 ## Subscribing to Sockets
 
 To listen to the events, simply call them like:
