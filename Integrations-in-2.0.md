@@ -66,3 +66,14 @@ module.exports = function(container) {
 
 If you are using HTTP instead of HTTPS, set the io.connect to http. (NEED TO CHECK THIS.  MAYBE SECURE = FALSE, TOO??)
 
+## Subscribing to Sockets
+
+To listen to the events, simply call them like:
+```
+    //This is a listener for the time event.  data is what is received.
+    socket.on('time', function(data){
+      console.log('The time was broadcast, and outputToConsole received it.  The time is: %s', JSON.stringify(data))
+    })
+```
+
+data is a JSON object and can be parsed through.
