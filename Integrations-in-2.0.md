@@ -74,4 +74,4 @@ To listen to the events, simply call them like:
     })
 ```
 
-data is a JSON object and can be parsed through.
+`data` is a JSON object and can be parsed through.  It varies depending upon the event that is listening.
