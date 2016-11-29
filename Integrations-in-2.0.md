@@ -64,7 +64,7 @@ module.exports = function(container) {
 }
 ```
 
-If you are using HTTP instead of HTTPS, set the io.connect to http. (NEED TO CHECK THIS.  MAYBE SECURE = FALSE, TOO??)
+If you are using HTTP instead of HTTPS, set the io.connect to http and secure: false.
 
 ## Subscribing to Sockets
 
