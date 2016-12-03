@@ -14,6 +14,7 @@ The listening part consists of Socket.IO events.  These events are:
 1. Socket#schedule
 1. Socket#chlorinator
 1. Socket#search
+1. Socket#all
 
 These are the same Socket.IO events that drive the bootstrap UI.
 
