@@ -104,7 +104,7 @@ Byte | Known? | Definition | Details
 11 | N | ?
 12 | N | ?
 13 | N | ?
-14 | Y | Mode/Units/Etc | Each bit has its own meaning when set or not.  At present not all bits have been decoded.  (Off[0]/On[1])<br>1 - Run Mode: Auto/Service<br>4 - Temp Units: Fahrenheit/Celsius<br>128 - Timeout: Off/On
+14 | Y | Mode/Units/Etc | Each bit has its own meaning when set or not.  At present not all bits have been decoded.  (Off[0]/On[1])<br>1 - Run Mode: Auto/Service<br>4 - Temp Units: Fahrenheit/Celsius<br>8 - Freeze Protection: Off/On<br>128 - Timeout: Off/On
 15 | N | ?
 16 | N | ?
 17 | N | ?
